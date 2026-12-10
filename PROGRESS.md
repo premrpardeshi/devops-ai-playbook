@@ -7,7 +7,7 @@ Started on:
 Track: starting out / already in DevOps, focusing on the AI rows
 
 ### Layer 1: Systems and hardware
-- [] 1.1 Pick an operating system
+- [ ] 1.1 Pick an operating system
 - [ ] 1.2 Operating system playlist
 - [ ] 1.3 Linux Journey
 - [ ] 1.4 Inspect your own laptop
